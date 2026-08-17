@@ -1,5 +1,6 @@
 'use client';
 import React, { useState, useEffect, useRef } from 'react';
+import Link from 'next/link';
 import gsap from 'gsap';
 
 export default function Contact() {
@@ -91,7 +92,7 @@ export default function Contact() {
             
             <label style={{ display: 'flex', gap: '12px', alignItems: 'flex-start', marginBottom: '24px', fontSize: '14px', color: 'var(--color-gray)' }}>
               <input type="checkbox" style={{ marginTop: '4px' }} required />
-              I consent to having Poise Media & Co. collect my details via this form.
+              <span>I consent to having Poise Media & Co. collect my details via this form in accordance with the <Link href="/privacy-policy" target="_blank" style={{ textDecoration: 'underline', color: 'var(--color-black)' }}>Privacy Policy</Link>.</span>
             </label>
             
             <button type="submit" className="pill-button" style={{ width: '100%', justifyContent: 'center' }} disabled={leadStatus === 'sending'}>
@@ -114,7 +115,7 @@ export default function Contact() {
             
             <label style={{ display: 'flex', gap: '12px', alignItems: 'flex-start', marginBottom: '24px', fontSize: '14px', color: 'var(--color-gray)' }}>
               <input type="checkbox" style={{ marginTop: '4px' }} required />
-              I consent to having Poise Media & Co. collect my details.
+              <span>I consent to having Poise Media & Co. collect my details in accordance with the <Link href="/privacy-policy" target="_blank" style={{ textDecoration: 'underline', color: 'var(--color-black)' }}>Privacy Policy</Link>.</span>
             </label>
             
             <button type="submit" className="pill-button" style={{ backgroundColor: 'var(--color-accent)', color: 'var(--color-black)' }} disabled={generalStatus === 'sending'}>

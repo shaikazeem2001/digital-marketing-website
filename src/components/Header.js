@@ -19,6 +19,7 @@ export default function Header() {
             <Link href="/about">About</Link>
             <Link href="/services">Services</Link>
             <Link href="/community">Community</Link>
+            <Link href="/insights">Insights</Link>
             <Link href="/contact">Contact</Link>
           </nav>
         </div>

@@ -4,7 +4,13 @@ import Footer from '@/components/Footer';
 import AnimateIn from '@/components/AnimateIn';
 import Script from 'next/script';
 
+export const metadata = {
+  title: "Poise Community & Events | Poise Media & Co.",
+  description: "Discover upcoming events, workshops, panels, and past recaps. Join the Poise community and let's collaborate to make noise."
+};
+
 export default function Community() {
+
   return (
     <>
       <Header />

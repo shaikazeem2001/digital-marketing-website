@@ -33,6 +33,7 @@ export default function Footer() {
               <Link href="/services" style={{ fontSize: '16px', fontWeight: 500 }}>Services</Link>
               <Link href="/services#programs" style={{ fontSize: '16px', fontWeight: 500 }}>Programs</Link>
               <Link href="/community" style={{ fontSize: '16px', fontWeight: 500 }}>Community</Link>
+              <Link href="/insights" style={{ fontSize: '16px', fontWeight: 500 }}>Insights</Link>
             </div>
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
@@ -52,6 +53,24 @@ export default function Footer() {
           </div>
         </div>
 
+        {/* Giant wordmark moment */}
+        <div style={{
+          fontSize: 'clamp(80px, 18vw, 240px)',
+          fontWeight: 900,
+          textAlign: 'center',
+          letterSpacing: '-0.06em',
+          color: 'rgba(255, 255, 255, 0.035)',
+          lineHeight: 0.8,
+          pointerEvents: 'none',
+          marginTop: '64px',
+          marginBottom: '24px',
+          fontFamily: 'var(--font-heading)',
+          textTransform: 'uppercase',
+          userSelect: 'none'
+        }}>
+          POISE
+        </div>
+
         {/* Bottom Bar */}
         <div style={{ 
           display: 'flex', 
@@ -64,10 +83,14 @@ export default function Footer() {
           fontSize: '14px',
           color: 'var(--color-gray)'
         }}>
-          <div>&copy; {new Date().getFullYear()} Poise Media & Co. All rights reserved.</div>
+          <div>
+            &copy; {new Date().getFullYear()} Poise Media & Co. All rights reserved. &nbsp;|&nbsp;&nbsp;
+            <Link href="/privacy-policy" style={{ textDecoration: 'underline' }}>Privacy Policy</Link>
+          </div>
           <a href="#" style={{ textDecoration: 'underline' }}>Back to top ↑</a>
         </div>
       </div>
     </footer>
   );
 }
+
