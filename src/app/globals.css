@@ -423,6 +423,36 @@ a {
   transform: scale(1.05);
 }
 
+@media (max-width: 768px) {
+  .apple-navbar-wrapper {
+    top: 12px;
+  }
+  .apple-navbar {
+    gap: 12px;
+    padding: 6px 12px;
+    max-width: 95%;
+  }
+  .apple-menu-btn {
+    font-size: 11px;
+    gap: 4px;
+    max-width: 70px;
+  }
+  .apple-nav-links {
+    gap: 10px;
+    font-size: 12px;
+  }
+  .apple-navbar:hover .apple-nav-links {
+    max-width: 260px;
+  }
+  .apple-nav-center .logo {
+    font-size: 14px;
+  }
+  .apple-nav-right .cta-btn {
+    padding: 8px 16px;
+    font-size: 11px;
+  }
+}
+
 /* Image Slider */
 .slider-container {
   overflow: hidden;
